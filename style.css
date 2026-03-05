@@ -1,0 +1,201 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:white;
+border-bottom:1px solid #ddd;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:70px;
+height:70px;
+}
+
+.logo h1{
+font-size:28px;
+margin:0;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:#333;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#2e8b57;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:30px 20px;
+background:#2e8b57;
+color:white;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.hero h2{
+margin-bottom:8px;
+font-size:28px;
+}
+
+.hero p{
+font-size:16px;
+opacity:0.9;
+}
+
+/* Pagrindinis container'is */
+
+.container{
+max-width:1000px;
+margin:0 auto;
+padding:0px 30px;
+}
+
+.container h3{
+text-align:center;
+margin-bottom:40px;
+margin-top:10px;
+}
+
+/* SECTION'ai */
+
+.section{
+display:flex;
+align-items:center;
+gap:40px;
+margin-bottom:50px;
+background:white;
+padding:35px;
+border-radius:14px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.section:nth-child(even){
+background:#f9f9f9;
+}
+
+.section.reverse{
+flex-direction:row-reverse;
+}
+
+.section img{
+width:50%;
+border-radius:14px;
+height:320px;
+object-fit:cover;
+box-shadow:0 8px 20px rgba(0,0,0,0.18);
+transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section img:hover{
+transform:scale(1.03);
+box-shadow:0 12px 28px rgba(0,0,0,0.22);
+}
+
+.text{
+width:50%;
+}
+
+.text h4{
+font-size:22px;
+margin-top:0;
+}
+
+.text p{
+line-height:1.6;
+}
+
+/* Lentelė */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-bottom:40px;
+}
+
+th, td{
+border:1px solid #ccc;
+padding:10px;
+text-align:center;
+}
+
+th{
+background:#2e8b57;
+color:white;
+}
+
+/* Forma */
+
+form{
+display:flex;
+flex-direction:column;
+max-width:400px;
+gap:10px;
+}
+
+input, select, textarea{
+padding:8px;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+button{
+background:#2e8b57;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#256f47;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#ddd;
+margin-top:40px;
+}
+
+@media (max-width:900px){
+
+.section{
+flex-direction:column;
+}
+
+.section.reverse{
+flex-direction:column;
+}
+
+.section img{
+width:100%;
+}
+
+.text{
+width:100%;
+}
+
+}
